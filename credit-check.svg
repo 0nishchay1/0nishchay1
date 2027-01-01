@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 218" width="960" height="218" role="img" aria-labelledby="title desc">
+<title id="title">Checking a credit refund after a failed AI generation</title>
+<desc id="desc">Illustrative balances. Start with ten credits. A failed job left nine. On retesting after the fix, the balance returned to ten.</desc>
+<defs>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#aab9d1" opacity=".16"/></pattern>
+  <g id="nine"><rect width="17" height="31" rx="4"/><rect x="22" width="17" height="31" rx="4"/><rect x="44" width="17" height="31" rx="4"/><rect x="66" width="17" height="31" rx="4"/><rect x="88" width="17" height="31" rx="4"/><rect x="110" width="17" height="31" rx="4"/><rect x="132" width="17" height="31" rx="4"/><rect x="154" width="17" height="31" rx="4"/><rect x="176" width="17" height="31" rx="4"/></g>
+</defs>
+<rect width="960" height="218" rx="18" fill="#121e30"/>
+<rect width="960" height="218" rx="18" fill="url(#grid)"/>
+<path d="M322 34v150M638 34v150" stroke="#43516a" stroke-dasharray="3 6"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#e2e8f4">
+  <text x="55" y="54">Before the run</text><text x="371" y="54">Failed job</text><text x="687" y="54">Retest after fix</text>
+</g>
+<g fill="#9cbeff" transform="translate(55 77)"><use href="#nine"/><rect x="198" width="17" height="31" rx="4"/></g>
+<g transform="translate(371 77)"><use href="#nine" fill="#9cbeff"/><rect x="198" width="17" height="31" rx="4" fill="none" stroke="#ffb083" stroke-width="2" stroke-dasharray="4 3"/></g>
+<g transform="translate(687 77)"><use href="#nine" fill="#9cbeff"/><rect x="198" width="17" height="31" rx="4" fill="#68e4c0"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+  <path d="M563 80c10-19 35-12 36 7 3 26-13 35-31 28-16-7-15-36 7-44" stroke="#ffb083"/>
+  <path d="M876 118q20 4 37-2m-9 9 8-8-10-5" stroke="#68e4c0"/>
+</g>
+<g font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#f4f6fd">
+  <text x="55" y="170">10 credits</text><text x="371" y="170" fill="#ffb083">9 credits</text><text x="687" y="170" fill="#68e4c0">10 credits</text>
+</g>
+</svg>
