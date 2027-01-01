@@ -1,5 +1,7 @@
 # Hi, I’m Nishchay.
 
+[View my QA portfolio](https://0nishchay1.web.app/) · [Download my résumé](https://0nishchay1.web.app/Nishchay_Agrawal_QA_Engineer.pdf)
+
 I’m the sole QA engineer at **AlchoTech**. I’ve tested **120+ AI tools**, from video generators to chatbots. For a video, I check how closely it follows the prompt, what it costs in credits and whether the downloaded file matches the requested settings.
 
 ### The video failed. Where did the credit go?
